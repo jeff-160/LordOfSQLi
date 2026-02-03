@@ -1,0 +1,1 @@
+print(bytes.fromhex('0000c6b00000c6550000ad73').decode("utf-16le"))
